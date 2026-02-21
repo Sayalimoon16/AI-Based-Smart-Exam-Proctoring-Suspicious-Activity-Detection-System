@@ -1,0 +1,359 @@
+[
+    {
+        "frame": "frame_00085.jpg",
+        "timestamp": 42.5,
+        "object": "cell phone",
+        "confidence": 0.754,
+        "severity": "High"
+    },
+    {
+        "frame": "frame_00086.jpg",
+        "timestamp": 43.0,
+        "object": "cell phone",
+        "confidence": 0.513,
+        "severity": "High"
+    },
+    {
+        "frame": "frame_00086.jpg",
+        "timestamp": 43.0,
+        "object": "cell phone",
+        "confidence": 0.267,
+        "severity": "High"
+    },
+    {
+        "frame": "frame_00087.jpg",
+        "timestamp": 43.5,
+        "object": "cell phone",
+        "confidence": 0.605,
+        "severity": "High"
+    },
+    {
+        "frame": "frame_00088.jpg",
+        "timestamp": 44.0,
+        "object": "cell phone",
+        "confidence": 0.574,
+        "severity": "High"
+    },
+    {
+        "frame": "frame_00089.jpg",
+        "timestamp": 44.5,
+        "object": "cell phone",
+        "confidence": 0.511,
+        "severity": "High"
+    },
+    {
+        "frame": "frame_00099.jpg",
+        "timestamp": 49.5,
+        "object": "cell phone",
+        "confidence": 0.748,
+        "severity": "High"
+    },
+    {
+        "frame": "frame_00099.jpg",
+        "timestamp": 49.5,
+        "object": "cell phone",
+        "confidence": 0.264,
+        "severity": "High"
+    },
+    {
+        "frame": "frame_00100.jpg",
+        "timestamp": 50.0,
+        "object": "cell phone",
+        "confidence": 0.577,
+        "severity": "High"
+    },
+    {
+        "frame": "frame_00100.jpg",
+        "timestamp": 50.0,
+        "object": "cell phone",
+        "confidence": 0.492,
+        "severity": "High"
+    },
+    {
+        "frame": "frame_00101.jpg",
+        "timestamp": 50.5,
+        "object": "cell phone",
+        "confidence": 0.889,
+        "severity": "High"
+    },
+    {
+        "frame": "frame_00101.jpg",
+        "timestamp": 50.5,
+        "object": "cell phone",
+        "confidence": 0.646,
+        "severity": "High"
+    },
+    {
+        "frame": "frame_00102.jpg",
+        "timestamp": 51.0,
+        "object": "cell phone",
+        "confidence": 0.849,
+        "severity": "High"
+    },
+    {
+        "frame": "frame_00102.jpg",
+        "timestamp": 51.0,
+        "object": "cell phone",
+        "confidence": 0.831,
+        "severity": "High"
+    },
+    {
+        "frame": "frame_00102.jpg",
+        "timestamp": 51.0,
+        "object": "cell phone",
+        "confidence": 0.784,
+        "severity": "High"
+    },
+    {
+        "frame": "frame_00103.jpg",
+        "timestamp": 51.5,
+        "object": "cell phone",
+        "confidence": 0.895,
+        "severity": "High"
+    },
+    {
+        "frame": "frame_00103.jpg",
+        "timestamp": 51.5,
+        "object": "cell phone",
+        "confidence": 0.592,
+        "severity": "High"
+    },
+    {
+        "frame": "frame_00105.jpg",
+        "timestamp": 52.5,
+        "object": "cell phone",
+        "confidence": 0.702,
+        "severity": "High"
+    },
+    {
+        "frame": "frame_00105.jpg",
+        "timestamp": 52.5,
+        "object": "cell phone",
+        "confidence": 0.635,
+        "severity": "High"
+    },
+    {
+        "frame": "frame_00105.jpg",
+        "timestamp": 52.5,
+        "object": "cell phone",
+        "confidence": 0.266,
+        "severity": "High"
+    },
+    {
+        "frame": "frame_00106.jpg",
+        "timestamp": 53.0,
+        "object": "cell phone",
+        "confidence": 0.868,
+        "severity": "High"
+    },
+    {
+        "frame": "frame_00106.jpg",
+        "timestamp": 53.0,
+        "object": "cell phone",
+        "confidence": 0.781,
+        "severity": "High"
+    },
+    {
+        "frame": "frame_00106.jpg",
+        "timestamp": 53.0,
+        "object": "cell phone",
+        "confidence": 0.705,
+        "severity": "High"
+    },
+    {
+        "frame": "frame_00106.jpg",
+        "timestamp": 53.0,
+        "object": "cell phone",
+        "confidence": 0.481,
+        "severity": "High"
+    },
+    {
+        "frame": "frame_00107.jpg",
+        "timestamp": 53.5,
+        "object": "cell phone",
+        "confidence": 0.842,
+        "severity": "High"
+    },
+    {
+        "frame": "frame_00107.jpg",
+        "timestamp": 53.5,
+        "object": "cell phone",
+        "confidence": 0.72,
+        "severity": "High"
+    },
+    {
+        "frame": "frame_00108.jpg",
+        "timestamp": 54.0,
+        "object": "book",
+        "confidence": 0.391,
+        "severity": "High"
+    },
+    {
+        "frame": "frame_00109.jpg",
+        "timestamp": 54.5,
+        "object": "cell phone",
+        "confidence": 0.691,
+        "severity": "High"
+    },
+    {
+        "frame": "frame_00109.jpg",
+        "timestamp": 54.5,
+        "object": "cell phone",
+        "confidence": 0.675,
+        "severity": "High"
+    },
+    {
+        "frame": "frame_00109.jpg",
+        "timestamp": 54.5,
+        "object": "cell phone",
+        "confidence": 0.403,
+        "severity": "High"
+    },
+    {
+        "frame": "frame_00109.jpg",
+        "timestamp": 54.5,
+        "object": "book",
+        "confidence": 0.389,
+        "severity": "High"
+    },
+    {
+        "frame": "frame_00111.jpg",
+        "timestamp": 55.5,
+        "object": "book",
+        "confidence": 0.283,
+        "severity": "High"
+    },
+    {
+        "frame": "frame_00112.jpg",
+        "timestamp": 56.0,
+        "object": "book",
+        "confidence": 0.302,
+        "severity": "High"
+    },
+    {
+        "frame": "frame_00113.jpg",
+        "timestamp": 56.5,
+        "object": "book",
+        "confidence": 0.422,
+        "severity": "High"
+    },
+    {
+        "frame": "frame_00119.jpg",
+        "timestamp": 59.5,
+        "object": "cell phone",
+        "confidence": 0.667,
+        "severity": "High"
+    },
+    {
+        "frame": "frame_00120.jpg",
+        "timestamp": 60.0,
+        "object": "cell phone",
+        "confidence": 0.56,
+        "severity": "High"
+    },
+    {
+        "frame": "frame_00121.jpg",
+        "timestamp": 60.5,
+        "object": "cell phone",
+        "confidence": 0.399,
+        "severity": "High"
+    },
+    {
+        "frame": "frame_00123.jpg",
+        "timestamp": 61.5,
+        "object": "cell phone",
+        "confidence": 0.336,
+        "severity": "High"
+    },
+    {
+        "frame": "frame_00124.jpg",
+        "timestamp": 62.0,
+        "object": "cell phone",
+        "confidence": 0.63,
+        "severity": "High"
+    },
+    {
+        "frame": "frame_00125.jpg",
+        "timestamp": 62.5,
+        "object": "cell phone",
+        "confidence": 0.736,
+        "severity": "High"
+    },
+    {
+        "frame": "frame_00126.jpg",
+        "timestamp": 63.0,
+        "object": "cell phone",
+        "confidence": 0.617,
+        "severity": "High"
+    },
+    {
+        "frame": "frame_00126.jpg",
+        "timestamp": 63.0,
+        "object": "cell phone",
+        "confidence": 0.39,
+        "severity": "High"
+    },
+    {
+        "frame": "frame_00127.jpg",
+        "timestamp": 63.5,
+        "object": "cell phone",
+        "confidence": 0.515,
+        "severity": "High"
+    },
+    {
+        "frame": "frame_00129.jpg",
+        "timestamp": 64.5,
+        "object": "cell phone",
+        "confidence": 0.462,
+        "severity": "High"
+    },
+    {
+        "frame": "frame_00130.jpg",
+        "timestamp": 65.0,
+        "object": "cell phone",
+        "confidence": 0.473,
+        "severity": "High"
+    },
+    {
+        "frame": "frame_00131.jpg",
+        "timestamp": 65.5,
+        "object": "cell phone",
+        "confidence": 0.326,
+        "severity": "High"
+    },
+    {
+        "frame": "frame_00131.jpg",
+        "timestamp": 65.5,
+        "object": "cell phone",
+        "confidence": 0.252,
+        "severity": "High"
+    },
+    {
+        "frame": "frame_00132.jpg",
+        "timestamp": 66.0,
+        "object": "cell phone",
+        "confidence": 0.293,
+        "severity": "High"
+    },
+    {
+        "frame": "frame_00132.jpg",
+        "timestamp": 66.0,
+        "object": "cell phone",
+        "confidence": 0.266,
+        "severity": "High"
+    },
+    {
+        "frame": "frame_00134.jpg",
+        "timestamp": 67.0,
+        "object": "cell phone",
+        "confidence": 0.477,
+        "severity": "High"
+    },
+    {
+        "frame": "frame_00134.jpg",
+        "timestamp": 67.0,
+        "object": "cell phone",
+        "confidence": 0.322,
+        "severity": "High"
+    }
+]

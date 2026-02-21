@@ -1,0 +1,914 @@
+{
+    "exam_date": "2026-02-22 01:20:34",
+    "total_events": 134,
+    "risk_level": "HIGH",
+    "risk_score": 562,
+    "events": [
+        {
+            "type": "Face Missing",
+            "timestamp": 0.0,
+            "duration": 14.0,
+            "severity": "Medium"
+        },
+        {
+            "type": "Face Missing",
+            "timestamp": 26.0,
+            "duration": 10.5,
+            "severity": "Medium"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 4.0,
+            "persons": 2,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 4.5,
+            "persons": 2,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 5.0,
+            "persons": 2,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 5.5,
+            "persons": 2,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 6.0,
+            "persons": 2,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 6.5,
+            "persons": 2,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 7.0,
+            "persons": 2,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 8.0,
+            "persons": 2,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 8.5,
+            "persons": 2,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 9.0,
+            "persons": 2,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 9.5,
+            "persons": 2,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 10.0,
+            "persons": 3,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 10.5,
+            "persons": 2,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 11.0,
+            "persons": 2,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 11.5,
+            "persons": 2,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 12.0,
+            "persons": 2,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 12.5,
+            "persons": 2,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 13.5,
+            "persons": 2,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 17.0,
+            "persons": 2,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 17.5,
+            "persons": 2,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 18.0,
+            "persons": 2,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 18.5,
+            "persons": 2,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 37.5,
+            "persons": 2,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 38.0,
+            "persons": 2,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 38.5,
+            "persons": 2,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 39.0,
+            "persons": 2,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 39.5,
+            "persons": 2,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 40.0,
+            "persons": 2,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 40.5,
+            "persons": 3,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 41.0,
+            "persons": 3,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 41.5,
+            "persons": 3,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 42.0,
+            "persons": 3,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 42.5,
+            "persons": 3,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 43.0,
+            "persons": 3,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 43.5,
+            "persons": 3,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 44.0,
+            "persons": 3,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 44.5,
+            "persons": 3,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 45.0,
+            "persons": 3,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 45.5,
+            "persons": 3,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 46.0,
+            "persons": 3,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 46.5,
+            "persons": 3,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 47.0,
+            "persons": 3,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 47.5,
+            "persons": 3,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 48.0,
+            "persons": 3,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 48.5,
+            "persons": 3,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 49.0,
+            "persons": 3,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 49.5,
+            "persons": 3,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 50.0,
+            "persons": 4,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 50.5,
+            "persons": 4,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 51.0,
+            "persons": 4,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 51.5,
+            "persons": 4,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 52.0,
+            "persons": 2,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 52.5,
+            "persons": 4,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 53.0,
+            "persons": 4,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 53.5,
+            "persons": 4,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 54.0,
+            "persons": 5,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 54.5,
+            "persons": 5,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 55.0,
+            "persons": 3,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 56.0,
+            "persons": 3,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 56.5,
+            "persons": 3,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 57.5,
+            "persons": 2,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 58.0,
+            "persons": 2,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 59.5,
+            "persons": 4,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 60.0,
+            "persons": 4,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 60.5,
+            "persons": 3,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 61.0,
+            "persons": 4,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 61.5,
+            "persons": 4,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 62.0,
+            "persons": 3,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 62.5,
+            "persons": 3,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 63.0,
+            "persons": 3,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 63.5,
+            "persons": 2,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 64.0,
+            "persons": 2,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 64.5,
+            "persons": 3,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 65.0,
+            "persons": 3,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 65.5,
+            "persons": 3,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 66.0,
+            "persons": 5,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 66.5,
+            "persons": 4,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 67.0,
+            "persons": 3,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 67.5,
+            "persons": 3,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 68.0,
+            "persons": 2,
+            "severity": "Critical"
+        },
+        {
+            "type": "Multiple Persons",
+            "timestamp": 82.0,
+            "persons": 2,
+            "severity": "Critical"
+        },
+        {
+            "type": "Forbidden Object",
+            "timestamp": 42.5,
+            "objects": [
+                "cell phone"
+            ],
+            "severity": "High"
+        },
+        {
+            "type": "Forbidden Object",
+            "timestamp": 43.0,
+            "objects": [
+                "cell phone"
+            ],
+            "severity": "High"
+        },
+        {
+            "type": "Forbidden Object",
+            "timestamp": 43.0,
+            "objects": [
+                "cell phone"
+            ],
+            "severity": "High"
+        },
+        {
+            "type": "Forbidden Object",
+            "timestamp": 43.5,
+            "objects": [
+                "cell phone"
+            ],
+            "severity": "High"
+        },
+        {
+            "type": "Forbidden Object",
+            "timestamp": 44.0,
+            "objects": [
+                "cell phone"
+            ],
+            "severity": "High"
+        },
+        {
+            "type": "Forbidden Object",
+            "timestamp": 44.5,
+            "objects": [
+                "cell phone"
+            ],
+            "severity": "High"
+        },
+        {
+            "type": "Forbidden Object",
+            "timestamp": 49.5,
+            "objects": [
+                "cell phone"
+            ],
+            "severity": "High"
+        },
+        {
+            "type": "Forbidden Object",
+            "timestamp": 49.5,
+            "objects": [
+                "cell phone"
+            ],
+            "severity": "High"
+        },
+        {
+            "type": "Forbidden Object",
+            "timestamp": 50.0,
+            "objects": [
+                "cell phone"
+            ],
+            "severity": "High"
+        },
+        {
+            "type": "Forbidden Object",
+            "timestamp": 50.0,
+            "objects": [
+                "cell phone"
+            ],
+            "severity": "High"
+        },
+        {
+            "type": "Forbidden Object",
+            "timestamp": 50.5,
+            "objects": [
+                "cell phone"
+            ],
+            "severity": "High"
+        },
+        {
+            "type": "Forbidden Object",
+            "timestamp": 50.5,
+            "objects": [
+                "cell phone"
+            ],
+            "severity": "High"
+        },
+        {
+            "type": "Forbidden Object",
+            "timestamp": 51.0,
+            "objects": [
+                "cell phone"
+            ],
+            "severity": "High"
+        },
+        {
+            "type": "Forbidden Object",
+            "timestamp": 51.0,
+            "objects": [
+                "cell phone"
+            ],
+            "severity": "High"
+        },
+        {
+            "type": "Forbidden Object",
+            "timestamp": 51.0,
+            "objects": [
+                "cell phone"
+            ],
+            "severity": "High"
+        },
+        {
+            "type": "Forbidden Object",
+            "timestamp": 51.5,
+            "objects": [
+                "cell phone"
+            ],
+            "severity": "High"
+        },
+        {
+            "type": "Forbidden Object",
+            "timestamp": 51.5,
+            "objects": [
+                "cell phone"
+            ],
+            "severity": "High"
+        },
+        {
+            "type": "Forbidden Object",
+            "timestamp": 52.5,
+            "objects": [
+                "cell phone"
+            ],
+            "severity": "High"
+        },
+        {
+            "type": "Forbidden Object",
+            "timestamp": 52.5,
+            "objects": [
+                "cell phone"
+            ],
+            "severity": "High"
+        },
+        {
+            "type": "Forbidden Object",
+            "timestamp": 52.5,
+            "objects": [
+                "cell phone"
+            ],
+            "severity": "High"
+        },
+        {
+            "type": "Forbidden Object",
+            "timestamp": 53.0,
+            "objects": [
+                "cell phone"
+            ],
+            "severity": "High"
+        },
+        {
+            "type": "Forbidden Object",
+            "timestamp": 53.0,
+            "objects": [
+                "cell phone"
+            ],
+            "severity": "High"
+        },
+        {
+            "type": "Forbidden Object",
+            "timestamp": 53.0,
+            "objects": [
+                "cell phone"
+            ],
+            "severity": "High"
+        },
+        {
+            "type": "Forbidden Object",
+            "timestamp": 53.0,
+            "objects": [
+                "cell phone"
+            ],
+            "severity": "High"
+        },
+        {
+            "type": "Forbidden Object",
+            "timestamp": 53.5,
+            "objects": [
+                "cell phone"
+            ],
+            "severity": "High"
+        },
+        {
+            "type": "Forbidden Object",
+            "timestamp": 53.5,
+            "objects": [
+                "cell phone"
+            ],
+            "severity": "High"
+        },
+        {
+            "type": "Forbidden Object",
+            "timestamp": 54.0,
+            "objects": [
+                "book"
+            ],
+            "severity": "High"
+        },
+        {
+            "type": "Forbidden Object",
+            "timestamp": 54.5,
+            "objects": [
+                "cell phone"
+            ],
+            "severity": "High"
+        },
+        {
+            "type": "Forbidden Object",
+            "timestamp": 54.5,
+            "objects": [
+                "cell phone"
+            ],
+            "severity": "High"
+        },
+        {
+            "type": "Forbidden Object",
+            "timestamp": 54.5,
+            "objects": [
+                "cell phone"
+            ],
+            "severity": "High"
+        },
+        {
+            "type": "Forbidden Object",
+            "timestamp": 54.5,
+            "objects": [
+                "book"
+            ],
+            "severity": "High"
+        },
+        {
+            "type": "Forbidden Object",
+            "timestamp": 55.5,
+            "objects": [
+                "book"
+            ],
+            "severity": "High"
+        },
+        {
+            "type": "Forbidden Object",
+            "timestamp": 56.0,
+            "objects": [
+                "book"
+            ],
+            "severity": "High"
+        },
+        {
+            "type": "Forbidden Object",
+            "timestamp": 56.5,
+            "objects": [
+                "book"
+            ],
+            "severity": "High"
+        },
+        {
+            "type": "Forbidden Object",
+            "timestamp": 59.5,
+            "objects": [
+                "cell phone"
+            ],
+            "severity": "High"
+        },
+        {
+            "type": "Forbidden Object",
+            "timestamp": 60.0,
+            "objects": [
+                "cell phone"
+            ],
+            "severity": "High"
+        },
+        {
+            "type": "Forbidden Object",
+            "timestamp": 60.5,
+            "objects": [
+                "cell phone"
+            ],
+            "severity": "High"
+        },
+        {
+            "type": "Forbidden Object",
+            "timestamp": 61.5,
+            "objects": [
+                "cell phone"
+            ],
+            "severity": "High"
+        },
+        {
+            "type": "Forbidden Object",
+            "timestamp": 62.0,
+            "objects": [
+                "cell phone"
+            ],
+            "severity": "High"
+        },
+        {
+            "type": "Forbidden Object",
+            "timestamp": 62.5,
+            "objects": [
+                "cell phone"
+            ],
+            "severity": "High"
+        },
+        {
+            "type": "Forbidden Object",
+            "timestamp": 63.0,
+            "objects": [
+                "cell phone"
+            ],
+            "severity": "High"
+        },
+        {
+            "type": "Forbidden Object",
+            "timestamp": 63.0,
+            "objects": [
+                "cell phone"
+            ],
+            "severity": "High"
+        },
+        {
+            "type": "Forbidden Object",
+            "timestamp": 63.5,
+            "objects": [
+                "cell phone"
+            ],
+            "severity": "High"
+        },
+        {
+            "type": "Forbidden Object",
+            "timestamp": 64.5,
+            "objects": [
+                "cell phone"
+            ],
+            "severity": "High"
+        },
+        {
+            "type": "Forbidden Object",
+            "timestamp": 65.0,
+            "objects": [
+                "cell phone"
+            ],
+            "severity": "High"
+        },
+        {
+            "type": "Forbidden Object",
+            "timestamp": 65.5,
+            "objects": [
+                "cell phone"
+            ],
+            "severity": "High"
+        },
+        {
+            "type": "Forbidden Object",
+            "timestamp": 65.5,
+            "objects": [
+                "cell phone"
+            ],
+            "severity": "High"
+        },
+        {
+            "type": "Forbidden Object",
+            "timestamp": 66.0,
+            "objects": [
+                "cell phone"
+            ],
+            "severity": "High"
+        },
+        {
+            "type": "Forbidden Object",
+            "timestamp": 66.0,
+            "objects": [
+                "cell phone"
+            ],
+            "severity": "High"
+        },
+        {
+            "type": "Forbidden Object",
+            "timestamp": 67.0,
+            "objects": [
+                "cell phone"
+            ],
+            "severity": "High"
+        },
+        {
+            "type": "Forbidden Object",
+            "timestamp": 67.0,
+            "objects": [
+                "cell phone"
+            ],
+            "severity": "High"
+        }
+    ]
+}

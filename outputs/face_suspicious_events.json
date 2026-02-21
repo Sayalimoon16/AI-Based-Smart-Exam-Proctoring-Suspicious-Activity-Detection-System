@@ -1,0 +1,16 @@
+[
+    {
+        "event": "Face Missing",
+        "start_time": 0.0,
+        "end_time": 14.0,
+        "duration": 14.0,
+        "severity": "Medium"
+    },
+    {
+        "event": "Face Missing",
+        "start_time": 26.0,
+        "end_time": 36.5,
+        "duration": 10.5,
+        "severity": "Medium"
+    }
+]

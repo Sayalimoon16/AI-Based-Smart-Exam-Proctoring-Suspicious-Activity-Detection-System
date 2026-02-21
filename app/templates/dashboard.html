@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Proctoring Dashboard</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <style>
+        body {
+            font-family: "Segoe UI";
+            background: #f4f6f9;
+            padding: 30px;
+            color: #2c3e50;
+        }
+
+        h1 {
+            margin-bottom: 25px;
+        }
+
+        .cards {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 18px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            flex: 1;
+            text-align: center;
+        }
+
+        .value {
+            font-size: 28px;
+            font-weight: bold;
+            margin-top: 6px;
+        }
+
+        .risk-high { color: #d63031; }
+        .risk-medium { color: #e67e22; }
+        .risk-low { color: #27ae60; }
+
+        .row {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 25px;
+        }
+
+        .chart-box {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            flex: 1;
+        }
+
+        .chart-box h3 {
+            margin-bottom: 10px;
+        }
+
+        .thumbs {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, 120px);
+            gap: 10px;
+        }
+
+        .thumbs img {
+            width: 110px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            transition: transform 0.2s;
+        }
+
+        .thumbs img:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>Smart Exam Proctoring Dashboard</h1>
+
+<!-- STATS -->
+<div class="cards">
+    <div class="card">
+        Risk Level
+        <div class="value risk-{{ stats.risk_level|lower }}">
+            {{ stats.risk_level }}
+        </div>
+    </div>
+
+    <div class="card">
+        Risk Score
+        <div class="value">{{ stats.risk_score }}</div>
+    </div>
+
+    <div class="card">
+        Total Events
+        <div class="value">{{ stats.total_events }}</div>
+    </div>
+
+    <div class="card">
+        Max Persons
+        <div class="value">{{ stats.max_persons }}</div>
+    </div>
+</div>
+
+<!-- CHARTS ROW -->
+<div class="row">
+    <div class="chart-box">
+        <h3>Event Distribution</h3>
+        <canvas id="eventChart"></canvas>
+    </div>
+
+    <div class="chart-box">
+        <h3>Forbidden Object Frequency</h3>
+        <canvas id="objectChart"></canvas>
+    </div>
+</div>
+
+<!-- TIMELINE + EVIDENCE -->
+<div class="row">
+    <div class="chart-box">
+        <h3>Event Timeline</h3>
+        <canvas id="timelineChart"></canvas>
+    </div>
+
+    <div class="chart-box">
+        <h3>Evidence Preview</h3>
+        <div class="thumbs">
+            {% for img in thumbs %}
+                <img src="{{ url_for('static', filename=img) }}">
+            {% endfor %}
+        </div>
+    </div>
+</div>
+
+<script>
+// EVENT DISTRIBUTION
+new Chart(document.getElementById("eventChart"), {
+    type: "bar",
+    data: {
+        labels: ["Face Missing","Multiple Persons","Forbidden"],
+        datasets: [{
+            data: [
+                {{ stats.face_events }},
+                {{ stats.person_events }},
+                {{ stats.forbidden_events }}
+            ]
+        }]
+    }
+});
+
+// OBJECT FREQUENCY
+new Chart(document.getElementById("objectChart"), {
+    type: "pie",
+    data: {
+        labels: {{ obj_labels|tojson }},
+        datasets: [{
+            data: {{ obj_values|tojson }}
+        }]
+    }
+});
+
+// TIMELINE  ✅ FIXED
+const timeline = {{ timeline|tojson }};
+
+new Chart(document.getElementById("timelineChart"), {
+    type: "line",
+    data: {
+        labels: timeline,
+        datasets: [{
+            label: "Events",
+            data: timeline.map((x,i)=>i+1),
+            fill: false,
+            tension: 0.2
+        }]
+    },
+    options: {
+        scales: {
+            x: {
+                title: { display: true, text: "Time (seconds)" }
+            },
+            y: {
+                display: false
+            }
+        }
+    }
+});
+</script>
+
+</body>
+</html>
