@@ -1,0 +1,17 @@
+# Large raw videos
+data/raw_videos/
+*.mp4
+*.avi
+*.mov
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Outputs
+outputs/
+uploads/
+
+# OS
+.DS_Store
+Thumbs.d
